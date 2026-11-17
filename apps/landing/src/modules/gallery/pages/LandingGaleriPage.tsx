@@ -1,8 +1,10 @@
-import React from 'react'
+import { Wrapper } from '@/shared/components'
 
 const LandingGaleriPage = () => {
   return (
-    <div>LandingGaleriPage</div>
+    <Wrapper>
+      <h1>Test</h1>
+    </Wrapper>
   )
 }
 

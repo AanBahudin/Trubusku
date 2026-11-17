@@ -18,7 +18,7 @@ const ServicesSection = () => {
                 {servicesData.map((item, index) => {
                     const Icon : LucideIcon = item.icon
                     return (
-                        <section key={index} className="group place-self-auto sha rounded-3xl bg-white flex flex-col items-start justify-start px-6 py-8 border border-slate-200 transition-all duration-150 hover:border-primary-400 hover:-translate-y-1 hover:shadow-2xl">
+                        <section key={index} className="group place-self-auto rounded-3xl bg-white flex flex-col items-start justify-start px-6 py-8 border border-slate-200 transition-all duration-150 hover:border-primary-400 hover:-translate-y-1 hover:shadow-2xl">
                             <div className="p-3 rounded-2xl bg-primary-300/50">
                                 <Icon size={30} className="stroke-primary-700" />
                             </div>

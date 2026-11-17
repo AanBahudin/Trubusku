@@ -4,7 +4,7 @@ import landingRouter from '@/routes/LandingRoute'
 const App = () => {
   return (
     <>
-       <RouterProvider router={landingRouter} />
+      <RouterProvider router={landingRouter} />
     </>
   )
 }

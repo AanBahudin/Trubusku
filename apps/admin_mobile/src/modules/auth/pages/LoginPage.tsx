@@ -19,6 +19,7 @@ const LoginPage = () => {
         {/* form container */}
         <View style={styles.form_container}>
           <FormInput Icon={AtSign} placeholder="Masukan email" label="Email" />
+          <FormInput Icon={AtSign} placeholder="Masukan email" label="Password" isPass />
         </View>
       </View>
     </View>
