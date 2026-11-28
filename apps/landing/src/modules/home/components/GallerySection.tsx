@@ -16,13 +16,13 @@ const GallerySection = () => {
             <Wrapper className='w-[90%] lg:w-[80%] flex flex-col items-center justify-between my-10'>
                 {/* title section */}
                 <section className='self-start mb-10'>
-                    <h4 className='text-2xl text-primary-700'>Galeri Trubusku</h4>
-                    <h1 className='text-4xl font-bold text-primary-900'>Lihat apa yang telah kami berikan</h1>
+                    <h4 className='text-md lg:text-2xl text-primary-700'>Galeri Trubusku</h4>
+                    <h1 className='text-2xl md:text-3xl lg:text-4xl font-bold text-primary-900'>Lihat apa yang telah kami berikan</h1>
                 </section>
 
-                <section className='px-10 rounded-xl mb-10 gap-x-6 bg-background-soft py-2 flex items-center justify-center'>
+                <section className='px-5 lg:px-10 rounded-xl mb-10 gap-x-6 bg-background-soft py-2 flex items-center justify-center'>
                     {galleryfilter.map(item => (
-                        <p className={`ease-in-out text-primary-700 cursor-default duration-200 ${isActive === item ? "border-b-primary-300/70 border-b" : "border-background-soft border-b hover:text-primary-500"}`} onClick={() => onChangeMenu(item)} key={item}>{item}</p>
+                        <p className={`ease-in-out text-xs md:text-md text-primary-700 cursor-default duration-200 ${isActive === item ? "border-b-primary-300/70 border-b" : "border-background-soft border-b hover:text-primary-500"}`} onClick={() => onChangeMenu(item)} key={item}>{item}</p>
                     ))}
                 </section>
 

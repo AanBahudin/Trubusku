@@ -10,7 +10,7 @@ const ProductsContainer = ({title, url, data} : ProductContainerPropsType) => {
   return (
     <section className='w-full my-10'>
         <main className='flex items-center justify-between'>
-            <h1 className='text-xl lg:text-2xl font-semibold text-primary-900'>{title}</h1>
+            <h1 className='text-sm md:text-lg lg:text-2xl font-semibold text-primary-900'>{title}</h1>
             <a href={url} className='text-sm lg:text-md text-secondary-500 hover:text-primary-300 duration-150 ease-in-out'>Selengkapnya</a>
         </main>
 

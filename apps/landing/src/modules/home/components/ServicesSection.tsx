@@ -8,8 +8,8 @@ const ServicesSection = () => {
         <Wrapper>
             <section className='w-full flex justify-between items-center'>
                 <main>
-                    <h2 className='text-2xl text-primary-700'>Solusi Hijau Terbaik Untuk Anda</h2>
-                    <h2 className='text-3xl lg:text-4xl font-bold text-primary-900'>Kami Hadir Menghadirkan Keindahan Alam di Setiap Ruang</h2>
+                    <h2 className='text  md:text-2xl text-primary-700'>Solusi Hijau Terbaik Untuk Anda</h2>
+                    <h2 className='text-2xl md:text-3xl lg:text-4xl font-bold text-primary-900'>Kami Hadir Menghadirkan Keindahan Alam di Setiap Ruang</h2>
                 </main>
             </section>
 
