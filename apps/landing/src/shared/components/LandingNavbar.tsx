@@ -1,8 +1,8 @@
 import { navlist } from '@/utils/landingnavlist';
-import Button from './Button';
-import { LogIn, MenuIcon } from 'lucide-react';
+import { MenuIcon } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import Logo from './Logo';
+import { NavLink } from 'react-router';
 
 const Navbar = () => {
 
@@ -24,18 +24,13 @@ const Navbar = () => {
         </section>
 
         {/* navlinks */}
-        <section className="hidden lg:flex flex-1 items-center justify-center gap-x-6 ">
+        <section className="hidden lg:flex  items-center justify-center gap-x-6 ">
           {navlist.map((item) => (
-            <a key={item.url} href={item.url} className="transition-colors duration-300 text-secondary-700 font-medium text-sm hover:text-primary-300">
-              {item.title}
-            </a>
+            <NavLink to={item.url} className={({isActive}) => `transition-colors duration-300 text-secondary-700 border-b-2 ${isActive ? 'border-primary-300' : 'border-transparent'} font-medium text-sm hover:text-primary-300`}>
+                {item.title}
+              </NavLink>
           ))}
         </section>
-
-        <Button className='hidden w-1/8 tracking-wide hover:bg-primary-500 duration-150 ease-in-out lg:flex items-center justify-center gap-x-2'>
-          <span>Masuk</span>
-          <LogIn className='w-5' />
-        </Button>
         <MenuIcon className='block lg:hidden hover:stroke-primary-700 duration-150 ease-in-out' />
       </main>
     </nav>
