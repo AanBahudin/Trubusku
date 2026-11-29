@@ -4,6 +4,7 @@ import Homepage from "@/modules/home/pages/Homepage";
 import LandingClientPage from "@/modules/klien/pages/LandingClientPage";
 import LandingLayananPage from "@/modules/layanan/pages/LandingLayananPage";
 import LandingPortfolioPage from "@/modules/portfolio/pages/LandingPortfolioPage";
+import LandingDetailProductPage from "@/modules/products/pages/LandingDetailProductPage";
 import LandingProductPage from "@/modules/products/pages/LandingProductPage";
 import LandingLayout from "@/shared/pages/LandingLayout";
 import { createBrowserRouter } from "react-router";
@@ -15,6 +16,7 @@ const router = createBrowserRouter([
         children: [
             {index: true, element: <Homepage />},
             {path: 'produk', id: 'produk', element: <LandingProductPage />},
+            {path: 'produk/:id', id: 'detail_produk', element: <LandingDetailProductPage />},
             {path: 'layanan', id:'layanan', element: <LandingLayananPage />},
             {path: 'kontak', id:'kontak', element: <LandingContactPage />},
             {path: 'client', id:'client', element: <LandingClientPage />},
