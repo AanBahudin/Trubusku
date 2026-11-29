@@ -3,14 +3,12 @@ import { menuList } from '@/shared/constant/menulist'
 
 const LayananNavs = () => {
 
-  const layanan = ['landscape', 'rental', 'boquet', 'Kolam', 'perawatan kolam', 'taman']
-
   return (
     <Wrapper className=' pb-20'>
-      <h2 className='text-3xl font-bold text-primary-900'>Layanan Trubusku</h2>
+      <h2 className='text-2xl lg:text-3xl font-bold text-primary-900'>Layanan Trubusku</h2>
         
       <section className='w-1/2 flex items-center justify-between gap-x-20'>
-        {/* Left section */}
+        {/* Left section
         <main>
           <h4 className='my-2 text-sm'>Jelajahi semua layanan</h4>
           <section className='w-full flex items-center justify-start gap-x-6'>
@@ -22,7 +20,7 @@ const LayananNavs = () => {
               })}
             </div>
           </section>
-        </main>
+        </main> */}
 
         {/* right section */}
         <main>

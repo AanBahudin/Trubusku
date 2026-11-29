@@ -11,7 +11,7 @@ type ButtonProps ={
 
 const Button = ({ size = 'md', variant = 'default', children, className } : ButtonProps) => {
   return (
-    <button className={cn(`${buttonVariantConfig[variant]} ${buttonSizeConfig[size]} transition-all ease-in-out duration-150`, className)}>
+    <button className={cn(`${buttonVariantConfig[variant]} ${buttonSizeConfig[size]} transition-all ease-in-out duration-150 rounded-lg`, className)}>
       {children}
     </button>
   )
