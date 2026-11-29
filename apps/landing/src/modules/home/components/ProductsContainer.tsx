@@ -6,7 +6,7 @@ type ProductContainerPropsType = {
     data?: any,
 }
 
-const ProductsContainer = ({title, url, data} : ProductContainerPropsType) => {
+const ProductsContainer = ({title, url} : ProductContainerPropsType) => {
   return (
     <section className='w-full my-10'>
         <main className='flex items-center justify-between'>

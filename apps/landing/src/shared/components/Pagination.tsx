@@ -6,9 +6,9 @@ type PaginationProps = {
     currentPage?: number
 }
 
-const Pagination = ({totalPage, currentPage=1} : PaginationProps) => {
+const Pagination = ({totalPage} : PaginationProps) => {
 
-    const lastTwoPages = (totalPage - currentPage) 
+    // const lastTwoPages = (totalPage - currentPage) 
 
     return (
         <section className='w-fit flex items-center justify-center gap-x-2'>
