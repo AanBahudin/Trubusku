@@ -1,5 +1,6 @@
 import angels_product_logo from './angels_product.png'
 import asdp_cilegon from './asdp_cilegon.png'
+import bank_bjb from './bank_bjb.png'
 import bank_bsi from './bank_bsi.png'
 import bank_danamon from './bank_danamon.png'
 import bank_muamalat from './bank_muamalat.png'
@@ -20,6 +21,7 @@ import telkomsel from './telkomsel.png'
 
 export {default as angels_product_logo} from './angels_product.png'
 export {default as asdp_cilegon} from './asdp_cilegon.png'
+export {default as bank_bjb} from './bank_bjb.png'
 export {default as bank_bsi} from './bank_bsi.png'
 export {default as bank_danamon} from './bank_danamon.png'
 export {default as bank_muamalat} from './bank_muamalat.png'
@@ -41,6 +43,7 @@ export {default as telkomsel} from './telkomsel.png'
 export const logos = [
   angels_product_logo,
   asdp_cilegon,
+  bank_bjb,
   bank_bsi,
   bank_danamon,
   bank_muamalat,

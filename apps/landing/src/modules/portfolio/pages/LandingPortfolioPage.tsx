@@ -1,8 +1,7 @@
 import logo from '@/assets/images/trubusku.png'
-import { Wrapper } from "@/shared/components"
-import ProductLayoutButtons from "@/shared/components/ProductLayoutButtons"
+import { TitlePage, Wrapper } from "@/shared/components"
 import aboutPic from '@/assets/images/House.jpeg'
-import { CalendarDays, MapPin, Pin } from 'lucide-react'
+import { CalendarDays, MapPin } from 'lucide-react'
 
 const LandingPortfolioPage = () => {
 
@@ -10,19 +9,11 @@ const LandingPortfolioPage = () => {
 
   return (
     <section>
-      <Wrapper className='w-full lg:w-full bg-background pt-20 pb-40'>
-        <section className='w-[80%] mx-auto flex justify-between items-center'>
-          <main>
-            <h2 className='text-2xl text-primary-700'>Klient Kami</h2>
-            <h2 className='text-3xl lg:text-4xl font-bold text-primary-900'>Kami Hadir Menghadirkan Keindahan Alam di Setiap Ruang</h2>
-          </main>
-        </section>
-      </Wrapper>
+      <TitlePage />
 
       <Wrapper className="my-20">
         <main className="flex items-center justify-between w-full">
           <h2 className='text md:text-xl text-primary-700'>Projects</h2>
-          <ProductLayoutButtons />
         </main>
       </Wrapper>
 

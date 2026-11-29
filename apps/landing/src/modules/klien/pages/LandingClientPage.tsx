@@ -13,11 +13,11 @@ const LandingClientPage = () => {
         </section>
       </Wrapper>
 
-      <Wrapper className="w-full my-10">
-        <main className="w-full grid grid-cols-4 gap-6 ">
+      <Wrapper className=" my-10">
+        <main className="w-full grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 ">
           {logos.map((item, index: number) => {
             return (
-              <div className="w-[300px] h-[150px]  object-cover p-3 rounded-xl">
+              <div className=" w-[180px] h-[90px] lg:w-[200px] lg:h-[100px] xl:w-[300px] xl:h-[150px]  object-cover p-3 rounded-xl">
                 <img key={index} src={item} className="w-full h-full object-contain" />
               </div>
             )
