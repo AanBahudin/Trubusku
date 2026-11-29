@@ -11,19 +11,24 @@ import { createBrowserRouter } from "react-router";
 
 const router = createBrowserRouter([
     {
-        path: "/",
-        element: <LandingLayout />,
-        children: [
-            {index: true, element: <Homepage />},
-            {path: 'produk', id: 'produk', element: <LandingProductPage />},
-            {path: 'produk/:id', id: 'detail_produk', element: <LandingDetailProductPage />},
-            {path: 'layanan', id:'layanan', element: <LandingLayananPage />},
-            {path: 'kontak', id:'kontak', element: <LandingContactPage />},
-            {path: 'client', id:'client', element: <LandingClientPage />},
-            {path: 'portfolio', id:'portfolio', element: <LandingPortfolioPage />},
-            {path: 'galeri', id:'galeri', element: <LandingGaleriPage />}
-        ]
-    }
-])
+      path: "/",
+      element: <LandingLayout />,
+      children: [
+        { index: true, element: <Homepage /> },
+        { path: "produk", id: "produk", element: <LandingProductPage /> },
+        { path: "produk/:id", id: "detail_produk", element: <LandingDetailProductPage /> },
+        { path: "layanan", id: "layanan", element: <LandingLayananPage /> },
+        { path: "kontak", id: "kontak", element: <LandingContactPage /> },
+        { path: "client", id: "client", element: <LandingClientPage /> },
+        { path: "portfolio", id: "portfolio", element: <LandingPortfolioPage /> },
+        { path: "galeri", id: "galeri", element: <LandingGaleriPage /> },
+      ],
+    },
+  ],
+  {
+    basename: "/Trubusku",
+  }
+);
+
 
 export default router
