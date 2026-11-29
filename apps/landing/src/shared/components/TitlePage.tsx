@@ -2,7 +2,7 @@ import Wrapper from "./Wrapper"
 
 const TitlePage = () => {
   return (
-    <Wrapper className='w-full lg:w-full bg-background pt-20 pb-40'>
+    <Wrapper className='w-full lg:w-full bg-background pt-20 pb-20'>
         <section className='w-[80%] mx-auto flex justify-between items-center'>
           <main>
             <h2 className='text-2xl text-primary-700'>Klient Kami</h2>

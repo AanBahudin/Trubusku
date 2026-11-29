@@ -1,9 +1,9 @@
 import { HeroSection } from "@/modules/home/components"
 import HomeProductCard from "@/modules/home/components/HomeProductCard"
-import { Dropdown, Pagination, Wrapper } from "@/shared/components"
+import { Dropdown, Pagination, TitlePage, Wrapper } from "@/shared/components"
 import InputForm from "@/shared/components/InputForm"
 import ProductLayoutButtons from "@/shared/components/ProductLayoutButtons"
-import { Search } from "lucide-react"
+import { Funnel, Search } from "lucide-react"
 import { ProductFilter } from "../components"
 
 const LandingProductPage = () => {
@@ -15,29 +15,20 @@ const LandingProductPage = () => {
 
   return (
     <Wrapper className="w-full lg:w-full min-h-screen pb-70 bg-background-card">
-      <HeroSection className="h-[70vh]" />
+      <TitlePage />
       <Wrapper>
         <header className="w-full pt-20 pb-6 flex items-center justify-center">
-          <h1 className="flex-1 text-secondary-900 font-semibold">Pengaturan Filter</h1>
-          <main className="w-6/8 flex items-start justify-between gap-x-4">
-            <InputForm className="w-4/8" Icon={Search} name="search" id="search" autoComplete="off" />
-
-            <div className="w-3/8 flex items-center justify-start gap-x-2">
-              <Dropdown
-                options={['Terbaru', 'Terlama', 'A-Z', 'Z-A']}
-                placeholder="Urutkan berdasarkan"
-                onChange={(val) => console.log('sort by', val)}
-              />
-              <ProductLayoutButtons />
-            </div>
+          <h1 className="hidden xl:block w-2/8 text-secondary-900 font-semibold bg-accent-100">Pengaturan Filter</h1>
+          <main className="flex-1 flex items-center justify-between gap-x-6">
+            <InputForm className="w-full xl:w-4/8" Icon={Search} name="search" id="search" autoComplete="off" />
+            <Funnel className="block xl:hidden" />
           </main>
         </header>
 
         <hr className="border border-slate-200" />
 
-        <main className="w-full flex items-start justify-center">
-
-          <section className="flex-1 flex flex-col gap-y-4 mt-6">
+        <main className="w-full flex items-start justify-start mt-6">
+          <section className="w-2/8 hidden xl:flex flex-col gap-y-4">
             <ProductFilter data={tipeProdukFilter} title="Tipe Produk"/>
             <ProductFilter data={tipeTanaman} title="Tanaman"/>
             <ProductFilter data={tipePot} title="Pot & Wadah"/>
@@ -45,8 +36,8 @@ const LandingProductPage = () => {
           </section>
 
           {/* product container */}
-          <section className="w-6/8 flex flex-col items-start justify-center">
-            <main className="w-full grid grid-cols-4">
+          <section className="flex-1 flex-col items-start justify-center">
+            <main className="w-full flex flex-wrap items-center justify-between gap-y-3">
               {Array.from({length: 20}).map((_, index) => (
                 <HomeProductCard price={0} title="Lorem Ipsum" key={index} />
               ))}

@@ -10,7 +10,7 @@ type HomeProductCardPropsType = {
 
 const HomeProductCard = ({title} : HomeProductCardPropsType) => {
   return (
-    <section className='min-w-56 min-h-60 cursor-auto flex flex-col hover:shadow-lg items-start mt-6 border border-slate-200 bg-background-card overflow-hidden rounded-xl group duration-150 ease-in-out'>
+    <section className='w-53 xl:w-56 min-h-60 cursor-auto flex flex-col hover:shadow-lg items-start border border-slate-200 bg-background-card overflow-hidden rounded-xl group duration-150 ease-in-out'>
       <div className='w-full h-40 overflow-hidden'>
         <img src={productPhoto} alt="Photo product" className='w-full h-50 object-cover self-center group-hover:scale-110 duration-150 ease-in-out' />
       </div>
