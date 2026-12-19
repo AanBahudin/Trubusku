@@ -20,7 +20,7 @@ export const CollectionCard = ({ item }: CollectionCardProps) => (
         className='absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105'
       />
 
-      <div className='absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent' />
+      <div className='absolute inset-0 bg-linear-to-t from-black/70 via-black/10 to-transparent' />
 
       <div className='absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 p-5'>
         <h3 className='min-w-0 flex-1 text-base font-semibold text-white lg:text-lg'>

@@ -12,7 +12,7 @@ export const ContactMap = ({ lat, lng, title, url }: ContactMapProps) => {
   const src = `https://www.google.com/maps?q=${lat},${lng}&z=16&output=embed`
 
   return (
-    <div className='relative h-80 overflow-hidden rounded-2xl border border-slate-200 bg-secondary-50 lg:h-auto lg:min-h-[32rem]'>
+    <div className='relative h-80 overflow-hidden rounded-2xl border border-slate-200 bg-secondary-50 lg:h-auto lg:min-h-128'>
       <iframe
         title={title}
         src={src}
