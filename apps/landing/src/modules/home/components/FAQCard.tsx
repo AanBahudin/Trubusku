@@ -1,30 +1,65 @@
+import { useState } from "react"
+import { ChevronDown } from "lucide-react"
 import { cn } from "@/lib/utils"
 import { faqList } from "@/utils/faqList"
-import { ChevronDown } from "lucide-react"
-import { useState } from "react"
 
 type FAQCardProps = {
   className?: string
 }
 
-const FAQCard = ({className} :FAQCardProps) => {
-  const [active, setActive] = useState<number | null>(1)
+const FAQCard = ({ className }: FAQCardProps) => {
+  const [activeId, setActiveId] = useState<number | null>(1)
+
+  const toggle = (id: number) => {
+    setActiveId((prev) => (prev === id ? null : id))
+  }
+
   return (
-    <main className="flex flex-col gap-y-2">
-      {faqList.map(item => (
-        <main key={item.id}  className={cn(`bg-background-card w-full px-4 py-2 rounded-xl ${active === item.id ? 'h-fit' : 'h-9'}  overflow-hidden duration-200 ease-in-out`, className)}>
-            <div className='flex items-center justify-between'>
-                <h5 className='text-secondary-900 font-medium text-[14px]'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure, ex.</h5>
-                <ChevronDown 
-                  onClick={() =>
-                    setActive(active === item.id ? null : item.id)
-                  }
-                  className={`${active === item.id ? 'rotate-180' : null} stroke-zinc-800 ease-in-out duration-200`} />
+    <ul className="flex flex-col gap-y-2">
+      {faqList.map((item) => {
+        const isOpen = activeId === item.id
+        const panelId = `faq-panel-${item.id}`
+
+        return (
+          <li
+            key={item.id}
+            className={cn("w-full rounded-xl bg-background-card px-4 border border-slate-200", className)}
+          >
+            <h3 className="text-[14px] font-medium text-secondary-900">
+              <button
+                type="button"
+                onClick={() => toggle(item.id)}
+                aria-expanded={isOpen}
+                aria-controls={panelId}
+                className="flex w-full cursor-pointer items-center justify-between gap-4 rounded-md py-2.5 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-300"
+              >
+                <span>Lorem, ipsum dolor sit amet consectetur adipisicing elit.</span>
+                <ChevronDown
+                  className={cn(
+                    "h-5 w-5 shrink-0 stroke-zinc-800 transition-transform duration-300 ease-in-out",
+                    isOpen && "rotate-180"
+                  )}
+                />
+              </button>
+            </h3>
+
+            <div
+              id={panelId}
+              className={cn(
+                "grid transition-[grid-template-rows,visibility] duration-300 ease-in-out",
+                isOpen ? "grid-rows-[1fr]" : "invisible grid-rows-[0fr]"
+              )}
+            >
+              <div className="overflow-hidden">
+                <p className="pb-3 text-[14px] leading-relaxed text-secondary-500">
+                  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsum minima voluptatum tempora magni ratione ut?
+                </p>
+              </div>
             </div>
-            <p className={`text-[14px] text-secondary-500 leading-relaxed my-2 duration-200 ease`}>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Qui, sit? Cum in iste eligendi praesentium impedit ex. Molestiae, exercitationem quibusdam. Natus, laudantium rem? Facere beatae amet saepe dolor totam minima.</p>
-        </main>
-      ))}
-    </main>
+          </li>
+        )
+      })}
+    </ul>
   )
 }
 

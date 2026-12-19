@@ -38,7 +38,7 @@ export default function PhotoGallery({ photos }: { photos: Photo[] }) {
             key={photo.src}
             type="button"
             onClick={() => setActive(i)}
-            className="group relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-2xl bg-stone-100"
+            className="group relative mb-4 block w-full break-inside-avoid overflow-hidden rounded-lg bg-stone-100"
           >
             <img
               src={photo.src}
