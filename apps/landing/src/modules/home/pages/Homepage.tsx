@@ -1,38 +1,42 @@
 import {
   // HeroSection, 
-  AboutSection, 
-  ServicesSection, 
-  CompayOfferCTA, 
-  ProjectsSections,
-  ServicesTypeSection,
-  ProductSection,
-  HomeCTA,
-  GallerySection,
-  FaqSection,
-  ContactSection} from "@/modules/home/components"
-import TestimonialSection from "../components/TestimonialSection"
-import { FaWhatsapp } from "react-icons/fa6"
+  // AboutSection, 
+  // ServicesSection,
+  // ServicesTypeSection,
+  HomeCTA,} from "@/modules/home/components"
 import HeroSectionNew from "../components/hero/HeroSection"
 import { SolutionsSection } from "../components/solutions/SolutionsSection"
+import { FeaturesSection } from "../components/features/FeaturesSection"
+import { ServicesSection } from "../components/services/ServicesSection"
+import { CorporateSection } from "../components/corporate/CorporateSection"
+import { ProjectsShowcaseSection } from "../components/projects/ProjectsShowcaseSection"
+import { ProductShowcaseSection } from "../components/showcase/ProductShowcaseSection"
+import { TestimonialsSection } from "../components/testimonials/TestimonialsSection"
+import { HomeFaqSection } from "../components/faq/HomeFaqSection"
+import { GallerySection } from "../components/gallery/GallerySection"
+import { CollectionSection } from "../components/collection/CollectionSection"
+import { ContactSection } from "../components/contact/ContactSection"
 
 const Homepage = () => {
   return (
     <section className="w-full relative min-h-[900vh]">
-      <div className="fixed z-100 bg-[#25d366] rounded-full w-18 h-18 top-165 left-350 flex items-center justify-center animate-pulse duration-75">
-        <FaWhatsapp className="w-10 h-10 fill-white" />
-      </div>
       <HeroSectionNew />
-      <AboutSection />
-      <ServicesSection />
-      <CompayOfferCTA />
-      <ProjectsSections />
+      {/* <AboutSection /> */}
+      <FeaturesSection />
+      <CollectionSection />
+      {/* <ServicesSection /> */}
+      {/* <CompayOfferCTA /> */}
+      <CorporateSection />
+      <ProjectsShowcaseSection />
+      {/* <ProjectsSections /> */}
       <SolutionsSection />
-      <ServicesTypeSection />
-      <ProductSection />
+      <ServicesSection />
+      {/* <ProductSection /> */}
+      <ProductShowcaseSection />
       <HomeCTA />
       <GallerySection />
-      <TestimonialSection />
-      <FaqSection />
+      <TestimonialsSection />
+      <HomeFaqSection />
       <ContactSection />
     </section>
   )

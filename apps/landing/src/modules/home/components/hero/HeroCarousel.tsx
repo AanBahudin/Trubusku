@@ -4,9 +4,9 @@ import type { HeroSlideData } from "./types";
 import { HeroSlide } from "./HeroSlide";
 import { HeroControls } from "./HeroControls";
 import { HeroDots } from "./HeroDots";
-import { useCarousel } from "./hooks/useCarousel";
-import { useAutoplay } from "./hooks/useAutoplay";
-import { useSwipe } from "./hooks/useSwipe";
+import { useCarousel } from "../../../../shared/hooks/useCarousel";
+import { useAutoplay } from "../../../../shared/hooks/useAutoplay";
+import { useSwipe } from "../../../../shared/hooks/useSwipe";
 
 interface HeroCarouselProps {
   slides: HeroSlideData[];
