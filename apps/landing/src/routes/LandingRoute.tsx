@@ -2,7 +2,7 @@ import LandingContactPage from "@/modules/contacts/pages/LandingContactPage";
 import LandingGaleriPage from "@/modules/gallery/pages/LandingGaleriPage";
 import Homepage from "@/modules/home/pages/Homepage";
 import LandingClientPage from "@/modules/klien/pages/LandingClientPage";
-import LandingLayananPage from "@/modules/layanan/pages/LandingLayananPage";
+// import LandingLayananPage from "@/modules/layanan/pages/LandingLayananPage";
 import LandingPortfolioPage from "@/modules/portfolio/pages/LandingPortfolioPage";
 import LandingDetailProductPage from "@/modules/products/pages/LandingDetailProductPage";
 import LandingProductPage from "@/modules/products/pages/LandingProductPage";
