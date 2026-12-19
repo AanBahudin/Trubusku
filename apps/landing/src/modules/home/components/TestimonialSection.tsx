@@ -4,7 +4,7 @@ import TestimonialCard from "./TestimonialCard"
 
 const TestimonialSection = () => {
   return (
-    <section className="w-full bg-background py-10 lg:py-0">
+    <section className="w-full py-20 lg:py-0">
         <Wrapper className="w-[90%] lg:w-[80%]">
             {/* title and icon section */}
             <section className="flex items-center justify-between">
@@ -21,7 +21,7 @@ const TestimonialSection = () => {
 
 
             {/* review cards */}
-            <section className="w-full flex items-center justify-between gap-x-6 py-6 mt-8 mb-10 overflow-x-scroll no-scrollbar">
+            <section className="w-full flex items-center justify-between gap-x-1 py-6 mt-8 mb-10 overflow-x-scroll no-scrollbar">
                 {Array.from({length: 5}).map((_, index) => (
                     <TestimonialCard key={index} />
                 ))}

@@ -14,8 +14,8 @@ const FaqSection = () => {
 
 
         {/* right */}
-        <section className='flex items-start justify-start gap-x-10 mt-8'>
-          <img src={img} alt="pictures" className='hidden lg:flex flex-1 w-145.25 h-99.75 rounded-2xl object-cover shadow-2xl' />
+        <section className='flex items-start justify-start gap-x-2 mt-8'>
+          <img src={img} alt="pictures" className='hidden lg:flex flex-1 w-145.25 h-99.75 rounded-lg object-cover shadow-2xl' />
           <main className='flex-1 flex flex-col gap-y-2'>
             <FAQCard />
           </main>

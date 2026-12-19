@@ -14,7 +14,7 @@ const ServicesSection = () => {
             </section>
 
             {/* card section */}
-            <section className='w-full grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 lg:grid-row-2 grid-flow-row-dense gap-4 mt-10'>
+            <section className='w-full grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 lg:grid-row-2 grid-flow-row-dense gap-1 mt-10'>
                 {servicesData.map((item, index) => {
                     const Icon : LucideIcon = item.icon
                     return (

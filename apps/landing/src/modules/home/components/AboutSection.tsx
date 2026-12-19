@@ -7,9 +7,9 @@ import { Link } from 'react-router'
 const AboutSection = () => {
   return (
     <section className='w-full bg-background'>
-      <Wrapper className="xl:pt-40 xl:pb-20 mx-auto flex flex-col lg:flex-row gap-x-20 items-center justify-between">
+      <Wrapper className="lg:pt-40 lg:pb-20 mx-auto flex flex-col lg:flex-row gap-x-20 items-center justify-between">
         {/* main image section */}
-        <img className='w-full h-65 mt-10 lg:w-3/8 lg:h-100 object-cover rounded-xl shadow-2xl' src={aboutPic} alt="About pict" />
+        <img className='w-full hidden lg:block h-65 mt-10 lg:w-3/8 lg:h-100 object-cover rounded-xl shadow-2xl' src={aboutPic} alt="About pict" />
         {/* description section */}
         <main className='w-full lg:w-5/8'>
           <h1 className='text-2xl md:text-3xl lg:text-4xl font-bold text-primary-900 mt-10 lg:mt-0'>Sekilas Mengenai Kami</h1>

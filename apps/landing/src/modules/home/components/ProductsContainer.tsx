@@ -14,8 +14,8 @@ const ProductsContainer = ({title, url} : ProductContainerPropsType) => {
             <a href={url} className='text-sm lg:text-md text-secondary-500 hover:text-primary-300 duration-150 ease-in-out'>Selengkapnya</a>
         </main>
 
-        <main className='w-full max-w-full overflow-x-scroll no-scrollbar flex items-center justify-evenly gap-x-4'>
-            {Array.from({length: 5}).map((_, index) => (
+        <main className='w-full overflow-x-scroll no-scrollbar flex items-center gap-1 mt-2'>
+            {Array.from({length: 10}).map((_, index) => (
                 <HomeProductCard key={index} price={100} rating={4} title='Lorem Ipsum' />
             ))}
         </main>

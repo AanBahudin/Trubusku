@@ -8,7 +8,7 @@ const ProjectsSections = () => {
     <section className='w-full'>
         <Wrapper className='w-[90%] xl:w-[80%] mx-auto flex flex-col-reverse xl:flex-row items-start justify-between gap-8 '>
             {/* image section */}
-            <section className='w-full hidden xl:w-fit xl:grid grid-cols-1 md:grid-cols-2 grid-rows-2 gap-2'>
+            <section className='w-full hidden xl:w-fit xl:grid grid-cols-1 md:grid-cols-2 grid-rows-2 gap-1'>
                 {Array.from({length: 4}).map((_, index) => {
                     return (
                         <img className='rounded-lg w-full h-40 lg:w-full lg:h-70 xl:w-80  object-cover' src={Img} alt="project image" key={index} />

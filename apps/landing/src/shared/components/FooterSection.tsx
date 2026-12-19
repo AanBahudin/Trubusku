@@ -7,7 +7,7 @@ const FooterSection = () => {
   const linksSection = ['Tentang Trubusku', 'Produk Trubusku', 'Layanan Trubusku', 'FAQ', 'Galeri Trubusku']
 
   return (
-    <main className='w-full lg:w-full  py-20 border-t-2 border-t-secondary-200'>
+    <main className='w-full lg:w-full py-20 border-t border-t-secondary-200'>
       <Wrapper>
         <section className='grid gap-y-10 xl:gap-y-0 grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-x-10'>
           <main className='w-8/8'>
