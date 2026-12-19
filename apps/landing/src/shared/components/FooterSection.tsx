@@ -16,7 +16,7 @@ const FooterSection = () => {
           </main>
 
           <main className='w-fit lg:place-self-center'>
-            <h2 className='uppercase text-secondary-900 font-semibold mb-4'>links</h2>
+            <h2 className='uppercase text-primary-900 font-semibold mb-4'>links</h2>
           
             <div className='flex flex-col gap-y-3'>
               {linksSection.map((item: string, index: number) => (
@@ -26,7 +26,7 @@ const FooterSection = () => {
           </main>
 
           <main className='flex flex-col items-start'>
-            <h2 className='uppercase text-secondary-900 font-semibold mb-4'>kontak</h2>
+            <h2 className='uppercase text-primary-900 font-semibold mb-4'>kontak</h2>
 
             <div className='flex items-center justify-center gap-x-2 text-secondary-700 text-sm'>
               <Phone className='w-4 stroke-secondary-900' />
@@ -48,13 +48,12 @@ const FooterSection = () => {
           <main className='flex flex-col items-start lg:place-self-start'>
             <h2 className='uppercase text-secondary-900 font-semibold mb-4'>media sosial</h2>
             <SocialMedia />
-            <p className='mt-6 text-sm text-secondary-800 tracking-wide'>@trubusku</p>
           </main>
         </section>
 
         <section className='my-10'>
           <hr className='w-full border border-slate-200 mb-4' />
-          <div className='w-full flex justify-between items-center text-xs md:text-sm text-secondary-500'>
+          <div className='w-full flex justify-between items-center text-xs md:text-sm text-primary-900'>
               <p>Kios Batu Alam Trubusku</p>
               <p>Dilindungi Hak Cipta dan Ketentuan Berlaku</p>
           </div>

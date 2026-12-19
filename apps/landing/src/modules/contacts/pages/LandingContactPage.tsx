@@ -35,7 +35,7 @@ const LandingContactPage = () => {
                   {item.data.map((subItem: any, index: number) => {
                     return (
                       <main key={index}>
-                        <div className=" border-2 border-slate-200 rounded-2xl min-h-[20vh] bg-background-card flex items-start justify-center p-5 flex-col transition-all duration-150 hover:border-primary-400 hover:-translate-y-1 hover:shadow-2xl">
+                        <div className=" border border-slate-200 rounded-xl min-h-[20vh] bg-background-card flex items-start justify-center p-5 flex-col transition-all duration-150 hover:border-primary-400 hover:-translate-y-1 hover:shadow-2xl">
                           <div className="w-10 h-10 rounded-md bg-primary-300/90 flex items-center justify-center gap-y-3">
                             <subItem.icon className={`${typeof subItem.icon === 'function' ? 'fill-white' : 'stroke-white'} w-5 h-5`}/>
                           </div>

@@ -19,7 +19,7 @@ const AboutSection = () => {
           <p className='my-4 text-[16px] text-secondary-500 leading-relaxed'>Kami percaya bahwa setiap ruang memiliki karakter yang berbeda. Karena itu, setiap proyek kami kerjakan dengan perhatian terhadap detail, kualitas material, dan kebutuhan setiap pelanggan, sehingga menghasilkan taman yang tidak hanya indah dipandang tetapi juga nyaman dinikmati dalam jangka panjang..</p>
 
           <Button>
-            <Link to='/layanan' className='flex items-center justify-center gap-x-2 cursor-default'>
+            <Link to='/portfolio' className='flex items-center justify-center gap-x-2 cursor-default'>
               <span>Pelajari lebih lanjut</span>
               <MoveRight className='w-4' strokeWidth={3} />
             </Link>

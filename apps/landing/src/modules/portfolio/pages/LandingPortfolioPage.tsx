@@ -17,7 +17,7 @@ const LandingPortfolioPage = () => {
         </main>
       </Wrapper>
 
-      <Wrapper className="my-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <Wrapper className="my-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2">
         {Array.from({length: 8}).map((_, index: number) => {
           return (
             <main key={index} className=" rounded-xl bg-background-card border p-2 border-slate-200 group hover:drop-shadow-2xl duration-200">

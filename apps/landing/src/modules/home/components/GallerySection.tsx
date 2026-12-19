@@ -16,7 +16,7 @@ const GallerySection = () => {
             <Wrapper className='w-[90%] lg:w-[80%] flex flex-col items-center justify-between my-10'>
                 {/* title section */}
 
-                <section className='px-5 lg:px-10 rounded-xl mb-10 gap-x-6 bg-background-soft py-2 flex items-center justify-center'>
+                <section className='px-5 lg:px-10 rounded mb-10 gap-x-6 bg-background-soft py-2 flex items-center justify-center'>
                     {galleryfilter.map(item => (
                         <p className={`ease-in-out text-xs md:text-md text-primary-700 cursor-default duration-200 ${isActive === item ? "border-b-primary-300/70 border-b" : "border-background-soft border-b hover:text-primary-500"}`} onClick={() => onChangeMenu(item)} key={item}>{item}</p>
                     ))}

@@ -1,6 +1,7 @@
 import { Button, Wrapper } from "@/shared/components"
 import ctaimg from '@/assets/images/CTA.jpeg'
 import { MoveRight } from "lucide-react"
+import { Link } from "react-router"
 
 const HomeCTA = () => {
   return (
@@ -12,10 +13,12 @@ const HomeCTA = () => {
           <h1 className="text-3xl xl:text-4xl font-bold text-primary-900">Andalkan Kami Pada Kebutuhan Anda!</h1>
           <p className="text-sm text-secondary-700 mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit accusantium, nesciunt doloremque nostrum eveniet, repudiandae repellendus vero quia nobis culpa molestias. Numquam minus facilis odio veniam molestiae adipisci perspiciatis atque?</p>
 
-          <Button className="mt-6 text-sm flex items-center justify-center gap-x-4">
-            <span>Bergabung Sekarang</span>
-            <MoveRight size={14} strokeWidth={3} />
-          </Button>
+          <Link to='/kontak'>
+            <Button className="mt-6 text-sm flex items-center justify-center gap-x-4">
+              <span>Bergabung Sekarang</span>
+              <MoveRight size={14} strokeWidth={3} />
+            </Button>
+          </Link>
         </main>
 
         <div className="hidden xl:flex w-3/8 max-h-full self-stretch bg-black overflow-hidden">
