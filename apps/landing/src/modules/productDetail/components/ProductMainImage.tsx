@@ -39,7 +39,7 @@ export const ProductMainImage = ({ src, alt, zoomLevel = 2 }: ProductMainImagePr
       onPointerMove={handlePointerMove}
       onPointerLeave={handlePointerLeave}
       className={cn(
-        'relative aspect-[4/3] overflow-hidden rounded-2xl border border-slate-200 bg-secondary-50',
+        'relative aspect-4/3 overflow-hidden rounded-2xl border border-slate-200 bg-secondary-50',
         isZoomed ? 'cursor-zoom-out' : 'cursor-zoom-in'
       )}
     >
