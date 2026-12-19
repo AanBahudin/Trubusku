@@ -1,1 +1,6 @@
+export {default as FilterCheckboxGroup} from './FilterCheckboxGroup'
+export {default as ProductFilterContainer} from './ProductFilterContainer'
 export {default as ProductFilter} from './ProductFilterContainer'
+export {default as ProductFilterModal} from './ProductFilterModal'
+export {default as ProductFilterSidebar} from './ProductFilterSidebar'
+export {default as ProductsHeader} from './ProductsHeader'
