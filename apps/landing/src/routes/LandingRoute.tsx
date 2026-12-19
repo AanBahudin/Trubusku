@@ -18,8 +18,6 @@ const router = createBrowserRouter([
         { path: "produk", id: "produk", element: <LandingProductPage /> },
         { path: "produk/:id", id: "detail_produk", element: <LandingProductDetail /> },
         // { path: "layanan", id: "layanan", element: <LandingLayananPage /> },
-        { path: "produk/:id", id: "detail_produk", element: <LandingProductDetail /> },
-        // { path: "layanan", id: "layanan", element: <LandingLayananPage /> },
         { path: "kontak", id: "kontak", element: <LandingContactPage /> },
         { path: "client", id: "client", element: <LandingClientPage /> },
         { path: "portfolio", id: "portfolio", element: <LandingPortfolioPage /> },
