@@ -1,4 +1,4 @@
-import { Button, SocialMedia, Wrapper } from "@/shared/components"
+import { SocialMedia, Wrapper } from "@/shared/components"
 import map from '@/assets/images/map.png'
 
 const ContactSection = () => {
