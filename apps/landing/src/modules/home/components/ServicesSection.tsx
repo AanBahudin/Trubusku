@@ -4,7 +4,7 @@ import type { LucideIcon } from 'lucide-react'
 
 const ServicesSection = () => {
   return (
-    <Wrapper className='w-full lg:w-full bg-background pt-20 pb-40'>
+    <Wrapper className='w-full lg:w-full bg-background py-20 xl:pt-20 xl:pb-20'>
         <Wrapper>
             <section className='w-full flex justify-between items-center'>
                 <main>
@@ -18,16 +18,16 @@ const ServicesSection = () => {
                 {servicesData.map((item, index) => {
                     const Icon : LucideIcon = item.icon
                     return (
-                        <section key={index} className="group place-self-auto rounded-3xl bg-white flex flex-col items-start justify-start px-6 py-8 border border-slate-200 transition-all duration-150 hover:border-primary-400 hover:-translate-y-1 hover:shadow-2xl">
-                            <div className="p-3 rounded-2xl bg-primary-300/50">
-                                <Icon size={30} className="stroke-primary-700" />
+                        <section key={index} className="group place-self-auto rounded-xl bg-white flex flex-col items-start justify-start px-6 py-4 border border-slate-200 transition-all duration-150 hover:border-primary-400 hover:-translate-y-1 hover:shadow-2xl">
+                            <div className="p-3 rounded-lg bg-primary-100/80">
+                                <Icon size={30} className="stroke-primary-900" />
                             </div>
 
-                            <h1 className="text-primary-700 font-semibold my-2 group-hover:text-primary-300 duration-200">
+                            <h1 className="text-primary-500 font-semibold my-2 group-hover:text-primary-300 duration-200">
                                 {item.title}
                             </h1>
 
-                            <p className="text-sm spacing font-inter tracking-wider leading-relaxed text-secondary-500">
+                            <p className="text-sm font-inter text-secondary-500">
                                 {item.text}
                             </p>
                         </section>

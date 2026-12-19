@@ -5,13 +5,13 @@ import { Link } from 'react-router'
 
 const ProjectsSections = () => {
   return (
-    <section className='w-full bg-background py-20'>
-        <Wrapper className='w-[90%] xl:w-[80%] mx-auto flex flex-col-reverse xl:flex-row items-start justify-between gap-8 my-10'>
+    <section className='w-full'>
+        <Wrapper className='w-[90%] xl:w-[80%] mx-auto flex flex-col-reverse xl:flex-row items-start justify-between gap-8 '>
             {/* image section */}
-            <section className='w-full xl:w-fit grid grid-cols-1 md:grid-cols-2 lg:place-content-stretch grid-rows-2 gap-2'>
+            <section className='w-full hidden xl:w-fit xl:grid grid-cols-1 md:grid-cols-2 grid-rows-2 gap-2'>
                 {Array.from({length: 4}).map((_, index) => {
                     return (
-                        <img className='rounded-2xl w-full lg:w-full lg:h-70 xl:w-80 h-70 object-cover' src={Img} alt="project image" key={index} />
+                        <img className='rounded-lg w-full h-40 lg:w-full lg:h-70 xl:w-80  object-cover' src={Img} alt="project image" key={index} />
                     )
                 })}
             </section>
@@ -24,7 +24,20 @@ const ProjectsSections = () => {
                 </h3>
                 <h1 className='text-2xl md:text-3xl lg:text-4xl font-bold my-4 text-primary-900'>A peak of our landscape creations</h1>
                 <p className='text-sm md:text-md leading-relaxed tracking-wide text-zinc-500'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates quae fugiat porro odit molestias eius ab dolorem illum ipsa enim, reiciendis quaerat aut quidem voluptatibus velit rem! Officia, officiis distinctio!</p>
-                <Button className='w-full md:text-md text-sm md:w-1/2 xl:w-3/8 mt-6'>
+
+                <main className='w-full flex my-6'>
+                    <div className='flex flex-1 flex-col items-center justify-center'>
+                        <h1 className='font-bold text-6xl md:text-7xl text-primary-700'>43+</h1>
+                        <p className='mt-2 text-sm text-secondary-700'>Project Completed</p>
+                    </div>
+
+                    <div className='flex flex-1 flex-col items-center justify-center'>
+                        <h1 className='font-bold text-6xl md:text-7xl text-primary-700'>21+</h1>
+                        <p className='mt-2 text-sm text-secondary-700'>Trustued Customer</p>
+                    </div>
+                </main>
+
+                <Button className='w-full md:text-md text-sm  mt-6'>
                     <Link to='/portfolio' className='gap-x-2 flex items-center justify-center'>
                         <span>Lihat projek</span>
                         <ArrowUpRight className='w-5' strokeWidth={3} />

@@ -8,7 +8,7 @@ interface HeroSectionType {
 const HeroSection = ({className} : HeroSectionType) => {
   return (
     <section>
-      <img src={heroImage} className={cn('w-full h-screen object-cover', className)} />
+      <img src={heroImage} className={cn('w-full h-[50vh] lg:h-screen object-cover', className)} />
     </section>
   )
 }
