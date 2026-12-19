@@ -22,7 +22,7 @@ export const HeroSlide = ({ slide, position, total, isActive }: HeroSlideProps) 
       draggable={false}
       className="absolute inset-0 h-full w-full object-cover"
     />
-    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+    <div className="absolute inset-0 bg-linear-to-t from-black/60 via-black/10 to-transparent" />
     <HeroSlideContent
       title={slide.title}
       description={slide.description}
