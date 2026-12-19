@@ -13,6 +13,7 @@ import {
 import TestimonialSection from "../components/TestimonialSection"
 import { FaWhatsapp } from "react-icons/fa6"
 import HeroSectionNew from "../components/hero/HeroSection"
+import { SolutionsSection } from "../components/solutions/SolutionsSection"
 
 const Homepage = () => {
   return (
@@ -25,6 +26,7 @@ const Homepage = () => {
       <ServicesSection />
       <CompayOfferCTA />
       <ProjectsSections />
+      <SolutionsSection />
       <ServicesTypeSection />
       <ProductSection />
       <HomeCTA />
