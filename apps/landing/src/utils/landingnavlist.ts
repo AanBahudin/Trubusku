@@ -7,10 +7,10 @@ export const navlist = [
         title: "Produk",
         url: "/produk"
     },
-    // {
-    //     title: "Layanan",
-    //     url: "/layanan"
-    // },
+    {
+        title: "Layanan",
+        url: "/layanan"
+    },
     {
         title: "Kontak",
         url: "/kontak"
