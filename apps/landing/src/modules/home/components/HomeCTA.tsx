@@ -10,7 +10,7 @@ const HomeCTA = () => {
         
         <main className="flex-1 py-5 lg:py-5 px-8">
           <h2 className="text-primary-700 mb-2">Buat Taman Kamu Sendiri</h2>
-          <h1 className="text-3xl xl:text-4xl font-bold text-primary-900">Andalkan Kami Pada Kebutuhan Anda!</h1>
+          <h1 className="text-3xl xl:text-4xl font-semibold text-primary-900">Andalkan Kami Pada Kebutuhan Anda!</h1>
           <p className="text-sm text-secondary-700 mt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sit accusantium, nesciunt doloremque nostrum eveniet, repudiandae repellendus vero quia nobis culpa molestias. Numquam minus facilis odio veniam molestiae adipisci perspiciatis atque?</p>
 
           <Link to='/kontak'>

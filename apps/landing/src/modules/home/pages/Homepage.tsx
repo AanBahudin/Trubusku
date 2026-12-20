@@ -16,22 +16,21 @@ import { HomeFaqSection } from "../components/faq/HomeFaqSection"
 import { GallerySection } from "../components/gallery/GallerySection"
 import { CollectionSection } from "../components/collection/CollectionSection"
 import { ContactSection } from "../components/contact/ContactSection"
+import { AboutSection } from "../components/about/AboutSection"
+import { ClientsSection } from "../components/clients/ClientsSection"
 
 const Homepage = () => {
   return (
     <section className="w-full relative min-h-[900vh]">
       <HeroSectionNew />
-      {/* <AboutSection /> */}
+      <AboutSection />
       <FeaturesSection />
       <CollectionSection />
-      {/* <ServicesSection /> */}
-      {/* <CompayOfferCTA /> */}
       <CorporateSection />
+      <ClientsSection />
       <ProjectsShowcaseSection />
-      {/* <ProjectsSections /> */}
       <SolutionsSection />
       <ServicesSection />
-      {/* <ProductSection /> */}
       <ProductShowcaseSection />
       <HomeCTA />
       <GallerySection />

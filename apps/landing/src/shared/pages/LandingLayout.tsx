@@ -1,7 +1,7 @@
 import { LandingNavbar, Wrapper } from '../components'
-import { FooterSection } from '@/modules/home/components'
 import { Outlet } from 'react-router'
 import { FaWhatsapp } from 'react-icons/fa'
+import { SiteFooter } from '../../modules/home/components/footer/SiteFooter'
 
 
 const LandingLayout = () => {
@@ -12,7 +12,7 @@ const LandingLayout = () => {
           <FaWhatsapp className="w-10 h-10 fill-white" />
         </div>
         <Outlet />
-        <FooterSection />
+        <SiteFooter />
     </Wrapper>
   )
 }
