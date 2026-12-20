@@ -3,9 +3,9 @@ import LandingGaleriPage from "@/modules/gallery/pages/LandingGaleriPage";
 import Homepage from "@/modules/home/pages/Homepage";
 import ClientPage from "@/modules/klien/pages/ClientPage";
 // import LandingLayananPage from "@/modules/layanan/pages/LandingLayananPage";
-import LandingPortfolioPage from "@/modules/portfolio/pages/LandingPortfolioPage";
 import LandingProductDetail from '@/modules/productDetail/pages/ProductDetailPage'
 import LandingProductPage from "@/modules/products/pages/LandingProductPage";
+import ProjectsPage from "@/modules/projects/pages/ProjectsPage";
 import LandingLayout from "@/shared/pages/LandingLayout";
 import { createBrowserRouter } from "react-router";
 
@@ -20,7 +20,7 @@ const router = createBrowserRouter([
         // { path: "layanan", id: "layanan", element: <LandingLayananPage /> },
         { path: "kontak", id: "kontak", element: <ContactPage /> },
         { path: "client", id: "client", element: <ClientPage /> },
-        { path: "portfolio", id: "portfolio", element: <LandingPortfolioPage /> },
+        { path: "portfolio", id: "portfolio", element: <ProjectsPage /> },
         { path: "galeri", id: "galeri", element: <LandingGaleriPage /> },
       ],
     },
