@@ -1,5 +1,5 @@
 import ContactPage from "@/modules/contacts/pages/ContactPage.tsx";
-import LandingGaleriPage from "@/modules/gallery/pages/LandingGaleriPage";
+import GalleryPage from "@/modules/gallery/pages/GalleryPage";
 import Homepage from "@/modules/home/pages/Homepage";
 import ClientPage from "@/modules/klien/pages/ClientPage";
 // import LandingLayananPage from "@/modules/layanan/pages/LandingLayananPage";
@@ -21,7 +21,7 @@ const router = createBrowserRouter([
         { path: "kontak", id: "kontak", element: <ContactPage /> },
         { path: "client", id: "client", element: <ClientPage /> },
         { path: "portfolio", id: "portfolio", element: <ProjectsPage /> },
-        { path: "galeri", id: "galeri", element: <LandingGaleriPage /> },
+        { path: "galeri", id: "galeri", element: <GalleryPage /> },
       ],
     },
   ],
